@@ -1,29 +1,29 @@
 ### Wstęp ###
 
-1. Odpalcie terminal
+Odpalcie terminal
 
 * cmd+spacja (odpala Spotlight)
 
 * wyszukajcie terminal
 
-2. Przenieście się do folderu, gdzie macie projekt buddy (najprawdopodobniej `cd Documents/buddy`)
+Przenieście się do folderu, gdzie macie projekt buddy (najprawdopodobniej `cd Documents/buddy`)
 
 ### Instalacja Vagranta ###
 
-1. W pierwszym kroku zainstalujcie homebrew, jeśli jeszcze nie macie:
+W pierwszym kroku zainstalujcie homebrew, jeśli jeszcze nie macie:
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 `
 
-2. Zainstalujcie VirtualBox 
+Zainstalujcie VirtualBox 
 
 `brew cask install virtualbox`
 
-3. Zainstalujcie Vagrant
+Zainstalujcie Vagrant
 
 `brew cask install vagrant`
 
-(4.) Opcjonalnie zainstalujcie sobie Vagrant-Manager
+Opcjonalnie zainstalujcie sobie Vagrant-Manager
 
 `brew cask install vagrant-manager`
 
