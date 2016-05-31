@@ -15,15 +15,15 @@ W pierwszym kroku zainstalujcie homebrew, jeśli jeszcze nie macie:
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 `
 
-Zainstalujcie VirtualBox 
+Zainstalujcie VirtualBox: 
 
 `brew cask install virtualbox`
 
-Zainstalujcie Vagrant
+Zainstalujcie Vagrant:
 
 `brew cask install vagrant`
 
-Opcjonalnie zainstalujcie sobie Vagrant-Manager
+Opcjonalnie zainstalujcie sobie Vagrant-Manager:
 
 `brew cask install vagrant-manager`
 
